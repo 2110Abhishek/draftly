@@ -1,0 +1,12 @@
+Meeting Notes - Weekly Sync
+
+Attendees: Abhishek, Reviewer
+Date: December 30, 2026
+
+Key Decisions:
+Keep the MVP focused on core editing, reliable autosave, file import, and strict sharing permissions.
+
+Action Items:
+Verify TXT import preserves separate paragraphs and line breaks.
+Confirm the imported document stays editable after refresh.
+
